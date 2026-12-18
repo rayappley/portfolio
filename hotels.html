@@ -333,21 +333,21 @@
     <h2 data-t="work.title"></h2>
   </div>
   <div class="work-cards">
+    <a class="work-card" href="#work/park-hyatt-mendoza" data-go="ph">
+      <div class="work-thumb" style="background-image:url(images/ph-01.jpg)"></div>
+      <div class="work-body"><span class="loc">City hotel</span><h3>Park Hyatt Mendoza</h3><p data-t="ph.card"></p><span class="work-cta" data-t="work.cta"></span></div>
+    </a>
     <a class="work-card" href="#work/destino-sur" data-go="ds">
       <div class="work-thumb" style="background-image:url(images/ds-12.jpg)"></div>
       <div class="work-body"><span class="loc">Hotel &amp; Spa</span><h3>Destino Sur</h3><p data-t="ds.card"></p><span class="work-cta" data-t="work.cta"></span></div>
-    </a>
-    <a class="work-card" href="#work/el-pilar" data-go="ep">
-      <div class="work-thumb" style="background-image:url(images/ep-09.jpg)"></div>
-      <div class="work-body"><span class="loc">Mountain lodge</span><h3>Hostería El Pilar</h3><p data-t="ep.card"></p><span class="work-cta" data-t="work.cta"></span></div>
     </a>
     <a class="work-card" href="#work/sheraton-bariloche" data-go="sh">
       <div class="work-thumb" style="background-image:url(images/sh-01.jpg)"></div>
       <div class="work-body"><span class="loc">Lakefront hotel</span><h3>Sheraton Bariloche</h3><p data-t="sh.card"></p><span class="work-cta" data-t="work.cta"></span></div>
     </a>
-    <a class="work-card" href="#work/park-hyatt-mendoza" data-go="ph">
-      <div class="work-thumb" style="background-image:url(images/ph-01.jpg)"></div>
-      <div class="work-body"><span class="loc">City hotel</span><h3>Park Hyatt Mendoza</h3><p data-t="ph.card"></p><span class="work-cta" data-t="work.cta"></span></div>
+    <a class="work-card" href="#work/el-pilar" data-go="ep">
+      <div class="work-thumb" style="background-image:url(images/ep-09.jpg)"></div>
+      <div class="work-body"><span class="loc">Mountain lodge</span><h3>Hostería El Pilar</h3><p data-t="ep.card"></p><span class="work-cta" data-t="work.cta"></span></div>
     </a>
   </div>
 </div></section>
@@ -741,9 +741,9 @@ const EH_IMGS = [25, 15, 14, 5, 23, 20, 22, 24, 12, 10, 1, 2, 3, 4, 6, 7, 8, 9, 
 const SH_IMGS = Array.from({length:47},(_,i)=>"images/sh-"+String(i+1).padStart(2,"0")+".jpg");
 const PH_IMGS = Array.from({length:35},(_,i)=>"images/ph-"+String(i+1).padStart(2,"0")+".jpg");
 const PROJ = {
-  ds:{slug:"destino-sur", title:"Destino Sur · Hotel & Spa", story:"pj.ds.story", meta:"m.ds", quote:"q.ds", by:"Sol · Destino Sur", imgs:DS_IMGS, next:"ep"},
-  ep:{slug:"el-pilar", title:"Hostería El Pilar", story:"pj.ep.story", meta:"m.ep", imgs:EP_IMGS, next:"sh"},
-  sh:{slug:"sheraton-bariloche", title:"Sheraton Bariloche", story:"pj.sh.story", meta:"m.sh", imgs:SH_IMGS, next:"ph"},
+  ds:{slug:"destino-sur", title:"Destino Sur · Hotel & Spa", story:"pj.ds.story", meta:"m.ds", quote:"q.ds", by:"Sol · Destino Sur", imgs:DS_IMGS, next:"sh"},
+  ep:{slug:"el-pilar", title:"Hostería El Pilar", story:"pj.ep.story", meta:"m.ep", imgs:EP_IMGS, next:"ph"},
+  sh:{slug:"sheraton-bariloche", title:"Sheraton Bariloche", story:"pj.sh.story", meta:"m.sh", imgs:SH_IMGS, next:"ep"},
   ph:{slug:"park-hyatt-mendoza", title:"Park Hyatt Mendoza", story:"pj.ph.story", meta:"m.ph", imgs:PH_IMGS, next:"ds"}
 };
 
